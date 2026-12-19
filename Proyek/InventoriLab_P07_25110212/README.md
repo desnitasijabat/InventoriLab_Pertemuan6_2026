@@ -24,3 +24,10 @@ Laporan pada laporan/Laporan_P07_25110212_Desnita Sijabat.pdf.
 
 ##Catatan
 Konfigurasi asli tidak disertakan karena berisi password.
+
+## Praktikum 9 - Login dan Hak Akses
+- Main class: tampilan.FormLogin
+- Akun demo dibuat dengan sql/P09_akun_demo.sql (database latihan lokal)
+- Admin: boleh menambah barang. Petugas: hanya melihat dan memuat ulang.
+- Hak akses diperiksa di dalam simpanBarang(), termasuk lewat Ctrl+S.
+- Bukti: bukti/pertemuan-09, laporan: laporan/Laporan_P09_25110212_Desnita_Sijabat.pdf
